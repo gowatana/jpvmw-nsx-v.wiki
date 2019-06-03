@@ -1,4 +1,26 @@
-# 「にほんごVMware」の NSX-V 関連の投稿。
+vCenter Object ID の探索。（VMID 編）
+- 2016年6月13日午後11時57分
+- https://communities.vmware.com/people/gowatana/blog/2016/06/13/vmid
+
+NSX の分散ロードバランシング（DLB）を体験してみる。Part 1（準備編）
+- 2016年5月23日午前8時28分
+- https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-1
+
+NSX の分散ロードバランシング（DLB）を体験してみる。Part 2（DLB 有効化）
+- 2016年5月23日午前8時30分	
+- https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-2
+
+NSX の分散ロードバランシング（DLB）を体験してみる。Part 3（VIP 構成）
+- 2016年5月23日午前8時34分	
+- https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-3
+
+NSX の分散ロードバランシング（DLB）を体験してみる。Part 4（動作確認）
+- 2016年5月23日午前8時37分
+- https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-4
+
+NSX の分散ロードバランシング（DLB）を体験してみる。Part 5（ESXi から見た DLB Filter）
+- 2016年5月23日午前8時41分	
+- https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-5
 
 NSX Edge LB の API 操作を体験してみる。Part 5（SSL オフロード）
 - 2016年5月15日午後9時23分
