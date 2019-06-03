@@ -1,3 +1,5 @@
+「にほんごVMware」の NSX V 関連の投稿。
+
 vCenter Object ID の探索。（VMID 編）
 - 2016年6月13日午後11時57分
 - https://communities.vmware.com/people/gowatana/blog/2016/06/13/vmid
