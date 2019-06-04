@@ -51,26 +51,16 @@ NSX Edge のスタティック ルート設定を PowerNSX で見てみる。
 PowerNSX での NSX への接続方法について。
 - 2017年7月5日午前1時40分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/04/conn-nsxsv)
 
-vRealize Log Insight と NSX DFW で通信の様子を可視化してみる。Part.3
-- 2017年7月3日午前9時1分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/02/vrli-dfw-23)
+vRealize Log Insight と NSX DFW で通信の様子を可視化してみる。
+- [Part.1](https://communities.vmware.com/people/gowatana/blog/2017/07/02/vrli-dfw-21) 2017年7月3日午前8時59分
+- [Part.2](https://communities.vmware.com/people/gowatana/blog/2017/07/02/vrli-dfw-22) 2017年7月3日午前9時1分
+- [Part.3](https://communities.vmware.com/people/gowatana/blog/2017/07/02/vrli-dfw-23) 2017年7月3日午前9時1分
 
-vRealize Log Insight と NSX DFW で通信の様子を可視化してみる。Part.2
-- 2017年7月3日午前9時1分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/02/vrli-dfw-22)
-
-vRealize Log Insight と NSX DFW で通信の様子を可視化してみる。Part.1
-- 2017年7月3日午前8時59分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/02/vrli-dfw-21)
-
-vRealize Log Insight で NSX DFW の Drop を確認してみる。Part.4
-- 2017年6月28日午後10時19分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/28/vrli-dfw-04)
-
-vRealize Log Insight で NSX DFW の Drop を確認してみる。Part.3
-- 2017年6月28日午前2時57分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/27/vrli-dfw-03)
-
-vRealize Log Insight で NSX DFW の Drop を確認してみる。Part.2
-- 2017年6月28日午前2時48分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/27/vrli-dfw-02)
-
-vRealize Log Insight で NSX DFW の Drop を確認してみる。Part.1
-- 2017年6月28日午前2時46分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/27/vrli-dfw-01)
+vRealize Log Insight で NSX DFW の Drop を確認してみる。
+- [Part.1](https://communities.vmware.com/people/gowatana/blog/2017/06/27/vrli-dfw-01) 2017年6月28日午前2時46分
+- [Part.2](https://communities.vmware.com/people/gowatana/blog/2017/06/27/vrli-dfw-02) 2017年6月28日午前2時48分
+- [Part.3](https://communities.vmware.com/people/gowatana/blog/2017/06/27/vrli-dfw-03) 2017年6月28日午前2時57分
+- [Part.4](https://communities.vmware.com/people/gowatana/blog/2017/06/28/vrli-dfw-04) 2017年6月28日午後10時19分
 
 Linux に取得した NSX Manager のデータ バックアップを自動削除してみる。
 - 2017年6月18日午後10時27分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/18/nsx-bk-cleanup)
@@ -96,62 +86,34 @@ vRealize Network Insight を HoL で体験してみる。
 vCenter Object ID の探索。（VMID 編）
 - 2016年6月13日午後11時57分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/06/13/vmid)
 
-NSX の分散ロードバランシング（DLB）を体験してみる。Part 1（準備編）
-- 2016年5月23日午前8時28分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-1)
+NSX の分散ロードバランシング（DLB）を体験してみる。
+- [Part 1（準備編）](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-1) 2016年5月23日午前8時28分
+- [Part 2（DLB 有効化）](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-2) 2016年5月23日午前8時30分
+- [Part 3（VIP 構成）](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-3) 2016年5月23日午前8時34分
+- [Part 4（動作確認）](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-4) 2016年5月23日午前8時37分
+- [Part 5（ESXi から見た DLB Filter）](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-5) 2016年5月23日午前8時41分
 
-NSX の分散ロードバランシング（DLB）を体験してみる。Part 2（DLB 有効化）
-- 2016年5月23日午前8時30分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-2)
+NSX Edge LB の API 操作を体験してみる。
+- [Part 1（はじめに）](https://communities.vmware.com/people/gowatana/blog/2016/05/15/nsx-api-edge-lb-1) 2016年5月15日午後8時53分
+- [Part 2（NSX Edge のデプロイ）](https://communities.vmware.com/people/gowatana/blog/2016/05/15/nsx-api-edge-lb-2) 2016年5月15日午後8時56分
+- [Part 3（One-Arm LB の設定）](https://communities.vmware.com/people/gowatana/blog/2016/05/15/nsx-api-edge-lb-3) 2016年5月15日午後9時4分
+- [Part 4（LB メンバのステータス確認）](https://communities.vmware.com/people/gowatana/blog/2016/05/15/nsx-api-edge-lb-4) 2016年5月15日午後9時10分
+- [Part 5（SSL オフロード）](https://communities.vmware.com/people/gowatana/blog/2016/05/15/nsx-api-edge-lb-5) 2016年5月15日午後9時23分
 
-NSX の分散ロードバランシング（DLB）を体験してみる。Part 3（VIP 構成）
-- 2016年5月23日午前8時34分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-3)
+NSX API での 分散 FW 設定を体験してみる。（HOL-SDC-1603 Module 3 より）
+- [Part 1](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-1-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A) 2016年5月6日午後6時40分
+- [Part 2](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-2-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A) 2016年5月6日午後6時42分
+- [Part 3](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-3-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A) 2016年5月6日午後6時45分
+- [Part 4](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-4-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A) 2016年5月6日午後6時57分
+- [Part 5](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-5-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A) 2016年5月6日午後7時1分
+- [Part 6](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-6-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A) 2016年5月6日午後7時4分
 
-NSX の分散ロードバランシング（DLB）を体験してみる。Part 4（動作確認）
-- 2016年5月23日午前8時37分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-4)
-
-NSX の分散ロードバランシング（DLB）を体験してみる。Part 5（ESXi から見た DLB Filter）
-- 2016年5月23日午前8時41分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-5)
-
-NSX Edge LB の API 操作を体験してみる。Part 5（SSL オフロード）
-- 2016年5月15日午後9時23分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/15/nsx-api-edge-lb-5)
-
-NSX Edge LB の API 操作を体験してみる。Part 4（LB メンバのステータス確認）
-- 2016年5月15日午後9時10分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/15/nsx-api-edge-lb-4)
-
-NSX Edge LB の API 操作を体験してみる。Part 3（One-Arm LB の設定）
-- 2016年5月15日午後9時4分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/15/nsx-api-edge-lb-3)
-
-NSX Edge LB の API 操作を体験してみる。Part 2（NSX Edge のデプロイ）
-- 2016年5月15日午後8時56分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/15/nsx-api-edge-lb-2)
-
-NSX Edge LB の API 操作を体験してみる。Part 1（はじめに）
-- 2016年5月15日午後8時53分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/15/nsx-api-edge-lb-1)
-
-NSX API での 分散 FW 設定を体験してみる。Part 6 （HOL-SDC-1603 Module 3 より）
-- 2016年5月6日午後7時4分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-6-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A)
-
-NSX API での 分散 FW 設定を体験してみる。Part 5 （HOL-SDC-1603 Module 3 より）
-- 2016年5月6日午後7時1分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-5-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A)
-
-NSX API での 分散 FW 設定を体験してみる。Part 4 （HOL-SDC-1603 Module 3 より）
-- 2016年5月6日午後6時57分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-4-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A)
-
-NSX API での 分散 FW 設定を体験してみる。Part 3 （HOL-SDC-1603 Module 3 より）
-- 2016年5月6日午後6時45分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-3-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A)
-
-NSX API での 分散 FW 設定を体験してみる。Part 2 （HOL-SDC-1603 Module 3 より）
-- 2016年5月6日午後6時42分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-2-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A)
-
-NSX API での 分散 FW 設定を体験してみる。Part 1 （HOL-SDC-1603 Module 3 より）
-- 2016年5月6日午後6時40分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/06/nsx-api-%E3%81%A7%E3%81%AE-%E5%88%86%E6%95%A3-fw-%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-1-hol-sdc-1603-module-3-%E3%82%88%E3%82%8A)
-
-NSX API で NW 構成変更を体験してみる。Part 2（HOL-SDC-1603 Module 2 より）
-- 2016年5月4日午前1時37分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/05/03/nsx-api-%E3%81%A7-nw-%E6%A7%8B%E6%88%90%E5%A4%89%E6%9B%B4%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-2-hol-sdc-1603-module-2-%E3%82%88%E3%82%8A)
+NSX API で NW 構成変更を体験してみる。
+- [HOL-SDC-1603 Module 1](https://communities.vmware.com/people/gowatana/blog/2016/04/26/nsx-api-%E3%81%A7-nw-%E6%A7%8B%E6%88%90%E5%A4%89%E6%9B%B4%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-hol-sdc-1603-module-1) 2016年4月27日午前1時42分
+- [Part 2（HOL-SDC-1603 Module 2 より）](https://communities.vmware.com/people/gowatana/blog/2016/05/03/nsx-api-%E3%81%A7-nw-%E6%A7%8B%E6%88%90%E5%A4%89%E6%9B%B4%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-part-2-hol-sdc-1603-module-2-%E3%82%88%E3%82%8A) 2016年5月4日午前1時37分
 
 NSX-v の API を HoL で実行してみる。（Firefox RESTClient 編）
 - 2016年4月30日午前11時53分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/04/29/nsx-v-%E3%81%AE-api-%E3%82%92-hol-%E3%81%A7%E5%AE%9F%E8%A1%8C%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-firefox-restclient-%E7%B7%A8)
-
-NSX API で NW 構成変更を体験してみる。（HOL-SDC-1603 Module 1）
-- 2016年4月27日午前1時42分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/04/26/nsx-api-%E3%81%A7-nw-%E6%A7%8B%E6%88%90%E5%A4%89%E6%9B%B4%E3%82%92%E4%BD%93%E9%A8%93%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-hol-sdc-1603-module-1)
 
 NSX の HoL で 工夫して DFW だけ機能検証してみる。
 - 2016年4月24日午後9時55分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/04/24/nsx-%E3%81%AE-hol-%E3%81%A7-%E5%B7%A5%E5%A4%AB%E3%81%97%E3%81%A6-dfw-%E3%81%A0%E3%81%91%E6%A9%9F%E8%83%BD%E6%A4%9C%E8%A8%BC%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
