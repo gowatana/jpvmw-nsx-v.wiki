@@ -6,11 +6,9 @@ vSphere に Kubernetes クラスタを構築してみる。（Kubernetes Anywher
 PowerNSX で NSX Manager / Controller / Edge の Syslog 転送先のサーバを設定してみる。
 - 2018年7月12日午前8時7分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/07/11/powernsx-syslog)
 
-NSX ESG / DLR で DHCP Server / Relay を構成してみる。（PowerNSX 編）
-- 2018年7月8日午後9時58分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/07/08/powernsx-edge-dhcp)
-
 NSX ESG / DLR で DHCP Server / Relay を構成してみる。
 - 2018年7月7日午後9時59分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/07/07/nsx-edge-dhcp)
+- 2018年7月8日午後9時58分 [PowerNSX 編](https://communities.vmware.com/people/gowatana/blog/2018/07/08/powernsx-edge-dhcp)
 
 PowerNSX で NSX の分散ファイアウォール除外リストを管理する。
 - 2018年7月6日午前1時2分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/07/05/nsx-fw-exclusion-list)
@@ -21,50 +19,28 @@ PowerNSX で NSX Edge の構成情報を修正してみる。
 PowerNSX で Edge Firewall のデフォルトルールを変更してみる。
 - 2018年6月27日午前6時23分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/06/26/hol1803-powernsx-edgefw)
 
-NSX の HoL シナリオを PowerNSX でためす。Part.7（DFW ルール作成）
-- 2018年6月13日午後8時1分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/06/13/hol1803-powernsx-07)
-
-NSX の HoL シナリオを PowerNSX でためす。Part.6（スクリプトでの作業の簡素化）
-- 2018年6月11日午後11時51分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/06/11/hol1803-powernsx-6)
-
-NSX の HoL シナリオを PowerNSX でためす。Part.5（ESG デプロイ / LB 構成）
-- 2018年6月10日午後7時56分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/06/10/hol1803-powernsx-05)
-
-NSX の HoL シナリオを PowerNSX でためす。Part.4（ECMP 設定）
-- 2018年6月9日午後9時21分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/06/09/hol1803-powernsx-04)
-
-NSX の HoL シナリオを PowerNSX でためす。Part.3（NSX Edge デプロイ）
-- 2018年6月8日午前12時32分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/06/07/hol1803-powernsx-03)
-
-NSX の HoL シナリオを PowerNSX でためす。Part.2（DLR 接続 / OSPF 設定）
-- 2018年6月6日午前8時22分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/06/05/hol1803-powernsx-02)
-
-NSX の HoL シナリオを PowerNSX でためす。Part.1（論理スイッチ 作成 / ESG 接続）
-- 2018年6月3日午後8時32分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/06/03/hol1803-powernsx-01)
+NSX の HoL シナリオを PowerNSX でためす。
+- [Part.1（論理スイッチ 作成 / ESG 接続）](https://communities.vmware.com/people/gowatana/blog/2018/06/03/hol1803-powernsx-01) 2018年6月3日午後8時32分
+- [Part.2（DLR 接続 / OSPF 設定）](https://communities.vmware.com/people/gowatana/blog/2018/06/05/hol1803-powernsx-02) 2018年6月6日午前8時22分
+- [Part.3（NSX Edge デプロイ）](https://communities.vmware.com/people/gowatana/blog/2018/06/07/hol1803-powernsx-03) 2018年6月8日午前12時32分
+- [Part.4（ECMP 設定）](https://communities.vmware.com/people/gowatana/blog/2018/06/09/hol1803-powernsx-04) 2018年6月9日午後9時21分
+- [Part.5（ESG デプロイ / LB 構成）](https://communities.vmware.com/people/gowatana/blog/2018/06/10/hol1803-powernsx-05) 2018年6月10日午後7時56分
+- [Part.6（スクリプトでの作業の簡素化）](https://communities.vmware.com/people/gowatana/blog/2018/06/11/hol1803-powernsx-6) 2018年6月11日午後11時51分
+- [Part.7（DFW ルール作成）](https://communities.vmware.com/people/gowatana/blog/2018/06/13/hol1803-powernsx-07) 2018年6月13日午後8時1分
 
 PowerCLI 10.0 の Docker コンテナを macOS で起動してみる。（PowerNSX も含む）
 - 2018年3月15日午後9時20分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/03/15/powercli10-docker)
 
-NSX で何かを 100 倍 にしてみるときに。（PowerNSX の紹介）
-- 2017年12月18日午後11時51分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/12/18/powernsx-auto-6)
-
 vNIC の Port ID を esxcli で確認してみる。（pktcap-uw むけ）
 - 2017年10月13日午前8時41分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/10/12/esxcli-portid)
 
-PowerNSX でテナント追加の自動化をしてみる。Part.5
-- 2017年7月13日午前7時29分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/12/powernsx-auto-5)
-
-PowerNSX でテナント追加の自動化をしてみる。Part.4
-- 2017年7月12日午後11時59分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/12/powernsx-auto-4)
-
-PowerNSX でテナント追加の自動化をしてみる。Part.3
-- 2017年7月9日午後6時11分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/09/powernsx-auto-3)
-
-PowerNSX でテナント追加の自動化をしてみる。Part.2
-- 2017年7月7日午後9時34分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/07/powernsx-auto-29)
-
-PowerNSX でテナント追加の自動化をしてみる。Part.1
-- 2017年7月6日午前9時7分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/05/powernsx-auto-1)
+PowerNSX でテナント追加の自動化をしてみる。
+- [Part.1](https://communities.vmware.com/people/gowatana/blog/2017/07/05/powernsx-auto-1) 2017年7月6日午前9時7分
+- [Part.2](https://communities.vmware.com/people/gowatana/blog/2017/07/07/powernsx-auto-2) 2017年7月7日午後9時34分
+- [Part.3](https://communities.vmware.com/people/gowatana/blog/2017/07/09/powernsx-auto-3) 2017年7月9日午後6時11分
+- [Part.4](https://communities.vmware.com/people/gowatana/blog/2017/07/12/powernsx-auto-4) 2017年7月12日午後11時59分
+- [Part.5](https://communities.vmware.com/people/gowatana/blog/2017/07/12/powernsx-auto-5) 2017年7月13日午前7時29分
+- [NSX で何かを 100 倍 にしてみるときに。（PowerNSX の紹介）](https://communities.vmware.com/people/gowatana/blog/2017/12/18/powernsx-auto-6) 2017年12月18日午後11時51分
 
 NSX ESG の SNAT 設定の様子。
 - 2017年7月6日午前2時49分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/05/esg-snat)
