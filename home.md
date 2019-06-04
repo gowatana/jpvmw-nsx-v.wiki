@@ -1,10 +1,10 @@
-「にほんごVMware」の NSX-V 関連の投稿。（～2018）
+# 「にほんごVMware」の NSX-V 関連の投稿。（～2018）
 
-# 新しい方だがそれでも古い。
+## 新しい方だがそれでも古いもの。
 vSphere に Kubernetes クラスタを構築してみる。（Kubernetes Anywhere）
 - 2018年8月25日午後10時50分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/08/25/k8s-anywhere)
 
-# PowerNSX Tips
+## PowerNSX Tips
 PowerCLI 10.0 の Docker コンテナを macOS で起動してみる。（PowerNSX も含む）
 - 2018年3月15日午後9時20分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/03/15/powercli10-docker)
 
@@ -23,7 +23,7 @@ PowerNSX で NSX Manager / Controller / Edge の Syslog 転送先のサーバを
 PowerNSX で NSX の分散ファイアウォール除外リストを管理する。
 - 2018年7月6日午前1時2分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/07/05/nsx-fw-exclusion-list)
 
-# PowerNSX と ESG。
+## PowerNSX と ESG。
 NSX ESG の SNAT 設定の様子。
 - 2017年7月6日午前2時49分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/05/esg-snat)
 
@@ -40,7 +40,7 @@ NSX ESG / DLR で DHCP Server / Relay を構成してみる。
 - 2018年7月7日午後9時59分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/07/07/nsx-edge-dhcp)
 - 2018年7月8日午後9時58分 [PowerNSX 編](https://communities.vmware.com/people/gowatana/blog/2018/07/08/powernsx-edge-dhcp)
 
-# そこそこ続きもの。
+## 続きもの。
 NSX の HoL シナリオを PowerNSX でためす。
 - [Part.1（論理スイッチ 作成 / ESG 接続）](https://communities.vmware.com/people/gowatana/blog/2018/06/03/hol1803-powernsx-01) 2018年6月3日午後8時32分
 - [Part.2（DLR 接続 / OSPF 設定）](https://communities.vmware.com/people/gowatana/blog/2018/06/05/hol1803-powernsx-02) 2018年6月6日午前8時22分
@@ -99,14 +99,14 @@ NSX-v の API を HoL で実行してみる。
 - [投稿](https://communities.vmware.com/people/gowatana/blog/2016/04/23/nsx-v-%E3%81%AE-api-%E3%82%92-hol-%E3%81%A7%E5%AE%9F%E8%A1%8C%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B) 2016年4月23日午後11時58分
 - [（Firefox RESTClient 編）](https://communities.vmware.com/people/gowatana/blog/2016/04/29/nsx-v-%E3%81%AE-api-%E3%82%92-hol-%E3%81%A7%E5%AE%9F%E8%A1%8C%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-firefox-restclient-%E7%B7%A8) 2016年4月30日午前11時53分
 
-# NSX Manager バックアップの工夫。
+## NSX Manager バックアップの工夫。
 NSX-v の簡易バックアップサーバ (SFTP) を Linux で用意する。
 - 2017年6月12日午後11時57分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/12/nsx-bk-sftp)
 
 Linux に取得した NSX Manager のデータ バックアップを自動削除してみる。
 - 2017年6月18日午後10時27分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/18/nsx-bk-cleanup)
 
-# その他。
+## その他。
 vNIC の Port ID を esxcli で確認してみる。（pktcap-uw むけ）
 - 2017年10月13日午前8時41分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/10/12/esxcli-portid)
 
@@ -116,12 +116,12 @@ NSX 6.2 の DFW ルール設定をマルチテナント構成にしてみる。
 vCenter Object ID の探索。（VMID 編）
 - 2016年6月13日午後11時57分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/06/13/vmid)
 
-# 本当に過去のもの。
-NSX の HoL で 工夫して DFW だけ機能検証してみる。
-- 2016年4月24日午後9時55分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/04/24/nsx-%E3%81%AE-hol-%E3%81%A7-%E5%B7%A5%E5%A4%AB%E3%81%97%E3%81%A6-dfw-%E3%81%A0%E3%81%91%E6%A9%9F%E8%83%BD%E6%A4%9C%E8%A8%BC%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
-
+## 本当に過去のもの。
 VMware NSX と VCP-NV / VCIX-NV の勉強方法について。
 - 2017年6月12日午前12時47分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/11/vcix-nv)
+
+NSX の HoL で 工夫して DFW だけ機能検証してみる。
+- 2016年4月24日午後9時55分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/04/24/nsx-%E3%81%AE-hol-%E3%81%A7-%E5%B7%A5%E5%A4%AB%E3%81%97%E3%81%A6-dfw-%E3%81%A0%E3%81%91%E6%A9%9F%E8%83%BD%E6%A4%9C%E8%A8%BC%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
 
 vRealize Network Insight を HoL で体験してみる。
 - 2016年10月11日午後11時8分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/10/11/vrni-hol)
