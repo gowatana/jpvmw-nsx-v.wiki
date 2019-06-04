@@ -1,6 +1,6 @@
-「にほんごVMware」の NSX V 関連の投稿。
+「にほんごVMware」の NSX-V 関連の投稿。（～2018）
 
-# 新しい方だが古い。
+# 新しい方だがそれでも古い。
 vSphere に Kubernetes クラスタを構築してみる。（Kubernetes Anywhere）
 - 2018年8月25日午後10時50分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/08/25/k8s-anywhere)
 
@@ -11,6 +11,9 @@ PowerCLI 10.0 の Docker コンテナを macOS で起動してみる。（PowerN
 Docker コンテナの PowerNSX を実行してみる。
 - 2017年6月14日午前12時52分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/13/docker-powernsx)
 
+PowerNSX での NSX への接続方法について。
+- 2017年7月5日午前1時40分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/04/conn-nsxsv)
+
 PowerNSX で VMware NSX の論理スイッチ (Logical Switch) を作成してみる。
 - 2016年12月1日午前8時38分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/11/30/powernsx)
 
@@ -19,6 +22,13 @@ PowerNSX で NSX Manager / Controller / Edge の Syslog 転送先のサーバを
 
 PowerNSX で NSX の分散ファイアウォール除外リストを管理する。
 - 2018年7月6日午前1時2分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/07/05/nsx-fw-exclusion-list)
+
+# PowerNSX と ESG。
+NSX ESG の SNAT 設定の様子。
+- 2017年7月6日午前2時49分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/05/esg-snat)
+
+NSX Edge のスタティック ルート設定を PowerNSX で見てみる。
+- 2017年7月6日午前2時42分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/07/05/powernsx-route)
 
 PowerNSX で NSX Edge の構成情報を修正してみる。
 - 2018年7月3日午前8時4分 [投稿](https://communities.vmware.com/people/gowatana/blog/2018/07/02/pwernsx-nsxedge-1)
@@ -59,23 +69,6 @@ vRealize Log Insight で NSX DFW の Drop を確認してみる。
 - [Part.3](https://communities.vmware.com/people/gowatana/blog/2017/06/27/vrli-dfw-03) 2017年6月28日午前2時57分
 - [Part.4](https://communities.vmware.com/people/gowatana/blog/2017/06/28/vrli-dfw-04) 2017年6月28日午後10時19分
 
-Linux に取得した NSX Manager のデータ バックアップを自動削除してみる。
-- 2017年6月18日午後10時27分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/18/nsx-bk-cleanup)
-
-NSX-v の簡易バックアップサーバ (SFTP) を Linux で用意する。
-- 2017年6月12日午後11時57分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/12/nsx-bk-sftp)
-
-vNIC の Port ID を esxcli で確認してみる。（pktcap-uw むけ）
-- 2017年10月13日午前8時41分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/10/12/esxcli-portid)
-
-
-
-NSX 6.2 の DFW ルール設定をマルチテナント構成にしてみる。
-- 2016年11月14日午前3時27分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/11/13/dfw-mt)
-
-vCenter Object ID の探索。（VMID 編）
-- 2016年6月13日午後11時57分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/06/13/vmid)
-
 NSX の分散ロードバランシング（DLB）を体験してみる。
 - [Part 1（準備編）](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-1) 2016年5月23日午前8時28分
 - [Part 2（DLB 有効化）](https://communities.vmware.com/people/gowatana/blog/2016/05/22/nsx-dlb-2) 2016年5月23日午前8時30分
@@ -106,6 +99,24 @@ NSX-v の API を HoL で実行してみる。
 - [投稿](https://communities.vmware.com/people/gowatana/blog/2016/04/23/nsx-v-%E3%81%AE-api-%E3%82%92-hol-%E3%81%A7%E5%AE%9F%E8%A1%8C%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B) 2016年4月23日午後11時58分
 - [（Firefox RESTClient 編）](https://communities.vmware.com/people/gowatana/blog/2016/04/29/nsx-v-%E3%81%AE-api-%E3%82%92-hol-%E3%81%A7%E5%AE%9F%E8%A1%8C%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-firefox-restclient-%E7%B7%A8) 2016年4月30日午前11時53分
 
+# NSX Manager バックアップの工夫。
+NSX-v の簡易バックアップサーバ (SFTP) を Linux で用意する。
+- 2017年6月12日午後11時57分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/12/nsx-bk-sftp)
+
+Linux に取得した NSX Manager のデータ バックアップを自動削除してみる。
+- 2017年6月18日午後10時27分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/06/18/nsx-bk-cleanup)
+
+# その他。
+vNIC の Port ID を esxcli で確認してみる。（pktcap-uw むけ）
+- 2017年10月13日午前8時41分 [投稿](https://communities.vmware.com/people/gowatana/blog/2017/10/12/esxcli-portid)
+
+NSX 6.2 の DFW ルール設定をマルチテナント構成にしてみる。
+- 2016年11月14日午前3時27分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/11/13/dfw-mt)
+
+vCenter Object ID の探索。（VMID 編）
+- 2016年6月13日午後11時57分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/06/13/vmid)
+
+# 本当に過去のもの。
 NSX の HoL で 工夫して DFW だけ機能検証してみる。
 - 2016年4月24日午後9時55分 [投稿](https://communities.vmware.com/people/gowatana/blog/2016/04/24/nsx-%E3%81%AE-hol-%E3%81%A7-%E5%B7%A5%E5%A4%AB%E3%81%97%E3%81%A6-dfw-%E3%81%A0%E3%81%91%E6%A9%9F%E8%83%BD%E6%A4%9C%E8%A8%BC%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
 
